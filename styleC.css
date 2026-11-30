@@ -1,0 +1,1039 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&family=Figtree:wght@400;500;600;700;800&display=swap');
+
+/* =====================================================================
+   CLUBE PRIME · identidade "vale de doceria"
+   Pistache de fundo, framboesa nas ações, verde-água de apoio,
+   gema de ovo nos carimbos, cacau no texto e nos contornos.
+   Os nomes das variáveis foram mantidos para o app.js continuar igual.
+   ===================================================================== */
+
+:root {
+  --bg: #e9f0dc;
+  --card: #fbfdf4;
+  --card-border: #bfcca8;
+  --primary: #b3124d;
+  --primary-glow: rgba(179, 18, 77, 0.16);
+  --primary-hover: #960f40;
+  --accent: #087569;
+  --accent-light: #d3eee9;
+  --accent-border: #9fd3ca;
+  --secondary: #dbe6c8;
+  --text: #2a140c;
+  --muted: #6f5547;
+  --muted-light: #9b8575;
+  --danger: #c4161c;
+
+  --edge: #2a140c;
+  --hard: #2a140c;
+  --gema: #ffd23f;
+  --on-gema: #2a140c;
+  --on-primary: #ffffff;
+  --on-accent: #ffffff;
+  --spot: #2a140c;
+  --on-spot: #f7ecdc;
+  --vip-bg: #fff0b8;
+  --dock-bg: #2a140c;
+  --dock-fg: #e9dcc6;
+  --dock-on: #ffd23f;
+  --dock-on-fg: #2a140c;
+  --page: #cdd9b5;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 28px;
+  --shadow-soft: 3px 3px 0 var(--hard);
+}
+
+[data-theme="dark"] {
+  --bg: #1b100b;
+  --card: #2a1a13;
+  --card-border: #4a3328;
+  --primary: #e53a73;
+  --primary-glow: rgba(229, 58, 115, 0.25);
+  --primary-hover: #cf2c63;
+  --accent: #2fc2ae;
+  --accent-light: rgba(47, 194, 174, 0.12);
+  --accent-border: rgba(47, 194, 174, 0.35);
+  --secondary: #35211a;
+  --text: #f6ead8;
+  --muted: #bfa795;
+  --muted-light: #8a7160;
+  --danger: #ff6b63;
+  --edge: #8c6a58;
+  --hard: #0c0604;
+  --gema: #ffc933;
+  --on-gema: #2a140c;
+  --on-primary: #ffffff;
+  --on-accent: #0f2a25;
+  --spot: #5a1637;
+  --on-spot: #fbeedd;
+  --vip-bg: rgba(255, 201, 51, 0.14);
+  --dock-bg: #f6ead8;
+  --dock-fg: #5b3f31;
+  --dock-on: #e53a73;
+  --dock-on-fg: #ffffff;
+  --page: #0d0705;
+}
+
+[data-theme="emerald"] {
+  --bg: #0a1713;
+  --card: #11251e;
+  --card-border: #1f3d33;
+  --primary: #12935f;
+  --primary-glow: rgba(18, 147, 95, 0.25);
+  --primary-hover: #0f7b50;
+  --accent: #e8c04a;
+  --accent-light: rgba(232, 192, 74, 0.12);
+  --accent-border: rgba(232, 192, 74, 0.35);
+  --secondary: #163229;
+  --text: #e6f4ec;
+  --muted: #8fb3a2;
+  --muted-light: #5f8272;
+  --danger: #ff6b63;
+  --edge: #2f6b55;
+  --hard: #030a07;
+  --gema: #ffd23f;
+  --on-gema: #1a1405;
+  --on-primary: #ffffff;
+  --on-accent: #1a1405;
+  --spot: #0e4a37;
+  --on-spot: #e6f4ec;
+  --vip-bg: rgba(255, 210, 63, 0.14);
+  --dock-bg: #e6f4ec;
+  --dock-fg: #3d6b58;
+  --dock-on: #12935f;
+  --dock-on-fg: #ffffff;
+  --page: #050d0a;
+}
+
+[data-theme="purple"] {
+  --bg: #130a21;
+  --card: #1d1233;
+  --card-border: #3a2761;
+  --primary: #7a4fe0;
+  --primary-glow: rgba(122, 79, 224, 0.28);
+  --primary-hover: #6740c4;
+  --accent: #ff7ab8;
+  --accent-light: rgba(255, 122, 184, 0.12);
+  --accent-border: rgba(255, 122, 184, 0.35);
+  --secondary: #261a45;
+  --text: #f3edff;
+  --muted: #b6a3e0;
+  --muted-light: #8069b8;
+  --danger: #ff6b8a;
+  --edge: #6b4fb0;
+  --hard: #05020b;
+  --gema: #ffd23f;
+  --on-gema: #1b1005;
+  --on-primary: #ffffff;
+  --on-accent: #2a0c1c;
+  --spot: #3b1d78;
+  --on-spot: #f3edff;
+  --vip-bg: rgba(255, 210, 63, 0.14);
+  --dock-bg: #efe8ff;
+  --dock-fg: #5a4690;
+  --dock-on: #7a4fe0;
+  --dock-on-fg: #ffffff;
+  --page: #09040f;
+}
+
+[data-theme="sunset"] {
+  --bg: #1d0e06;
+  --card: #2d1709;
+  --card-border: #54301a;
+  --primary: #e4571b;
+  --primary-glow: rgba(228, 87, 27, 0.28);
+  --primary-hover: #c94a14;
+  --accent: #ffc23d;
+  --accent-light: rgba(255, 194, 61, 0.12);
+  --accent-border: rgba(255, 194, 61, 0.35);
+  --secondary: #3a1e0e;
+  --text: #fff0e0;
+  --muted: #e0b38a;
+  --muted-light: #a97b57;
+  --danger: #ff6b63;
+  --edge: #a8602f;
+  --hard: #080302;
+  --gema: #ffd23f;
+  --on-gema: #2b1a00;
+  --on-primary: #ffffff;
+  --on-accent: #2b1a00;
+  --spot: #7a2a0a;
+  --on-spot: #fff0e0;
+  --vip-bg: rgba(255, 210, 63, 0.14);
+  --dock-bg: #ffe9cf;
+  --dock-fg: #7a4a26;
+  --dock-on: #e4571b;
+  --dock-on-fg: #ffffff;
+  --page: #0e0603;
+}
+
+[data-theme="midnight"] {
+  --bg: #000000;
+  --card: #0b0b0b;
+  --card-border: #232323;
+  --primary: #e0186c;
+  --primary-glow: rgba(224, 24, 108, 0.3);
+  --primary-hover: #c4135c;
+  --accent: #19e3ff;
+  --accent-light: rgba(25, 227, 255, 0.1);
+  --accent-border: rgba(25, 227, 255, 0.35);
+  --secondary: #141414;
+  --text: #ffffff;
+  --muted: #9a9a9a;
+  --muted-light: #666666;
+  --danger: #ff4d4d;
+  --edge: #cfcfcf;
+  --hard: #5c0b2f;
+  --gema: #ffe14a;
+  --on-gema: #000000;
+  --on-primary: #ffffff;
+  --on-accent: #001b1f;
+  --spot: #1a1a1a;
+  --on-spot: #ffffff;
+  --vip-bg: rgba(255, 225, 74, 0.12);
+  --dock-bg: #ffffff;
+  --dock-fg: #555555;
+  --dock-on: #e0186c;
+  --dock-on-fg: #ffffff;
+  --page: #000000;
+}
+
+/* ---------- Base ---------- */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background-color: var(--page);
+  color: var(--text);
+  font-family: 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  line-height: 1.4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4,
+.brand-title,
+.stat-val,
+.admin-stat-val,
+.hero-name,
+.company-title,
+.discount-badge {
+  font-family: 'Bricolage Grotesque', 'Figtree', system-ui, sans-serif;
+  font-stretch: 92%;
+  letter-spacing: -0.02em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+input[type="checkbox"] {
+  accent-color: var(--primary);
+}
+
+.app-shell {
+  width: 100%;
+  max-width: 480px;
+  background-color: var(--bg);
+  height: 100vh;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  padding-bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--edge) transparent;
+}
+
+/* ---------- Cabeçalho ---------- */
+
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+  padding: calc(12px + env(safe-area-inset-top, 0px)) 18px 12px;
+  background: var(--bg);
+  border-bottom: 2px dashed var(--edge);
+  position: sticky;
+  top: 0;
+  z-index: 90;
+}
+
+.brand-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  font-size: 1.3rem;
+  letter-spacing: -0.03em;
+  color: var(--text);
+}
+
+/* Logotipo: um bilhete com picote nas laterais e uma estrela de gema */
+.brand-mark {
+  position: relative;
+  display: inline-block;
+  width: 32px;
+  height: 22px;
+  border-radius: 4px;
+  transform: rotate(-8deg);
+  background:
+    radial-gradient(circle at 0 50%, var(--bg) 0 4px, transparent 4.5px),
+    radial-gradient(circle at 100% 50%, var(--bg) 0 4px, transparent 4.5px),
+    var(--primary);
+  box-shadow: 2px 2px 0 var(--hard);
+  flex-shrink: 0;
+}
+
+.brand-mark::after {
+  content: '✦';
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  line-height: 1;
+  color: var(--gema);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.theme-toggle-btn {
+  background: var(--card);
+  border: 2px solid var(--edge);
+  color: var(--text);
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 0.95rem;
+  box-shadow: 2px 2px 0 var(--hard);
+}
+
+.theme-toggle-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: none;
+}
+
+.location-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--text);
+  background: var(--card);
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 2px solid var(--edge);
+  white-space: nowrap;
+}
+
+/* ---------- Selos de status (carimbos) ---------- */
+
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-weight: 800;
+  font-size: 0.66rem;
+  letter-spacing: 0.04em;
+  border: 2px solid var(--edge);
+  white-space: nowrap;
+}
+
+.status-badge.vip {
+  background: var(--gema);
+  color: var(--on-gema);
+  border-color: var(--edge);
+}
+
+.status-badge.free {
+  background: var(--secondary);
+  color: var(--muted);
+  border-color: var(--card-border);
+}
+
+.status-badge.lojista {
+  background: #d8f5c8;
+  color: #1c4a0e;
+  border-color: #1c4a0e;
+}
+
+.status-badge.admin {
+  background: #ffe49a;
+  color: #5a3a00;
+  border-color: #5a3a00;
+}
+
+/* ---------- Telas ---------- */
+
+.screen {
+  display: none;
+  padding: 20px 18px;
+}
+
+.screen.active {
+  display: block !important;
+  animation: screen-in 0.2s ease-out;
+}
+
+@keyframes screen-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* ---------- Painel do membro ---------- */
+
+.hero-card {
+  background: var(--primary);
+  border: 2px solid var(--edge);
+  border-radius: 18px 18px 18px 4px;
+  padding: 12px 16px;
+  margin-bottom: 12px;
+  color: #ffffff;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 5px 5px 0 var(--hard);
+}
+
+.hero-welcome {
+  font-size: 0.6rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--gema);
+}
+
+.hero-name {
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin-top: 1px;
+  color: #ffffff;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 2px dashed rgba(255, 255, 255, 0.4);
+}
+
+.stat-item {
+  flex: 1;
+}
+
+.stat-val {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.stat-lbl {
+  font-size: 0.6rem;
+  color: rgba(255, 255, 255, 0.82);
+  margin-top: 1px;
+}
+
+/* ---------- Painéis de controle (lojista / admin) ---------- */
+
+.admin-panel-container, [data-admin-panel], .panel-controle-highlight {
+  position: relative;
+  border: 2px solid var(--edge);
+  box-shadow: 5px 5px 0 var(--hard);
+}
+
+.admin-panel-container::before, .panel-controle-highlight::before {
+  content: none;
+}
+
+/* ---------- Cupons como bilhetes ---------- */
+
+.company-card {
+  position: relative;
+  background-color: var(--card);
+  background-image: repeating-linear-gradient(to bottom, var(--edge) 0 5px, transparent 5px 10px);
+  background-repeat: no-repeat;
+  background-size: 2px calc(100% - 28px);
+  background-position: 17px 14px;
+  border: 2px solid var(--edge);
+  border-radius: 6px 16px 16px 6px;
+  padding: 18px 18px 18px 36px;
+  margin-bottom: 18px;
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.company-card:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--hard);
+}
+
+/* furos do picote, no topo e na base do bilhete */
+.company-card::before,
+.company-card:not(.patrocinado)::after {
+  content: '';
+  position: absolute;
+  left: 11px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 2px solid var(--edge);
+}
+
+.company-card::before { top: -8px; }
+.company-card:not(.patrocinado)::after { bottom: -8px; }
+
+.company-card.patrocinado,
+.company-card[data-patrocinado="true"] {
+  border-color: var(--primary);
+  background-color: var(--accent-light);
+  box-shadow: 5px 5px 0 var(--primary);
+}
+
+.company-card.patrocinado::before,
+.company-card[data-patrocinado="true"]::before {
+  border-color: var(--primary);
+}
+
+.company-card.patrocinado::after {
+  content: '★ DESTAQUE';
+  position: absolute;
+  top: -12px;
+  right: 16px;
+  background: var(--gema);
+  color: var(--on-gema);
+  font-size: 0.62rem;
+  font-weight: 800;
+  padding: 3px 8px;
+  border: 2px solid var(--edge);
+  border-radius: 6px;
+  letter-spacing: 0.04em;
+  transform: rotate(2deg);
+}
+
+.company-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.company-title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.company-meta {
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin-top: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* o desconto vira um carimbo de gema, levemente torto */
+.discount-badge {
+  background: var(--gema);
+  color: var(--on-gema);
+  border: 2px solid var(--edge);
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-weight: 800;
+  font-size: 0.82rem;
+  white-space: nowrap;
+  transform: rotate(-3deg);
+  box-shadow: 2px 2px 0 var(--hard);
+  flex-shrink: 0;
+}
+
+.card-vip-banner {
+  background: var(--vip-bg);
+  border: 2px solid var(--edge);
+  padding: 18px;
+  border-radius: 6px 20px 20px 6px;
+  margin-bottom: 18px;
+  box-shadow: 4px 4px 0 var(--hard);
+}
+
+/* ---------- Abas (login e admin) ---------- */
+
+.auth-tabs {
+  display: flex;
+  background: var(--card);
+  padding: 3px;
+  border-radius: 12px;
+  border: 2px solid var(--edge);
+  margin-bottom: 20px;
+}
+
+.auth-tab {
+  flex: 1;
+  padding: 10px 6px;
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--muted);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.auth-tab.active {
+  background: var(--gema);
+  color: var(--on-gema);
+  box-shadow: inset 0 0 0 2px var(--edge);
+}
+
+/* ---------- Formulários ---------- */
+
+.form-group {
+  margin-bottom: 14px;
+}
+
+.form-group label {
+  font-size: 0.78rem;
+  color: var(--muted);
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 700;
+}
+
+.form-control {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 2px solid var(--edge);
+  background: var(--card);
+  color: var(--text);
+  font-size: 0.92rem;
+  outline: none;
+  transition: box-shadow 0.12s ease;
+}
+
+.form-control::placeholder {
+  color: var(--muted-light);
+}
+
+.form-control:focus {
+  box-shadow: 3px 3px 0 var(--primary);
+}
+
+/* ---------- Categorias ---------- */
+
+.categories-bar {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 2px 3px 10px 2px;
+  margin-bottom: 14px;
+  scrollbar-width: none;
+}
+
+.categories-bar::-webkit-scrollbar {
+  display: none;
+}
+
+.category-pill {
+  background: var(--card);
+  border: 2px solid var(--edge);
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  white-space: nowrap;
+  cursor: pointer;
+  color: var(--text);
+  font-weight: 700;
+  box-shadow: 2px 2px 0 var(--hard);
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.category-pill:active {
+  transform: translate(2px, 2px);
+  box-shadow: none;
+}
+
+.category-pill.active {
+  background: var(--gema);
+  color: var(--on-gema);
+}
+
+/* ---------- Botões ---------- */
+
+.btn {
+  width: 100%;
+  padding: 13px 16px;
+  border: 2px solid var(--edge);
+  border-radius: 999px;
+  background: var(--primary);
+  color: var(--on-primary);
+  font-weight: 700;
+  font-size: 0.92rem;
+  letter-spacing: -0.005em;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 3px 3px 0 var(--hard);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+  text-decoration: none;
+}
+
+.btn:active:not(:disabled) {
+  transform: translate(3px, 3px);
+  box-shadow: 0 0 0 var(--hard);
+}
+
+@media (hover: hover) {
+  .btn:hover:not(:disabled) {
+    transform: translate(-1px, -1px);
+    box-shadow: 4px 4px 0 var(--hard);
+  }
+  .btn:active:not(:disabled) {
+    transform: translate(3px, 3px);
+    box-shadow: 0 0 0 var(--hard);
+  }
+}
+
+.btn:disabled {
+  box-shadow: none;
+}
+
+.btn-cyan {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.btn-google,
+.btn-outline {
+  background: var(--card);
+  color: var(--text);
+}
+
+.btn-small {
+  padding: 7px 12px;
+  font-size: 0.75rem;
+  border-radius: 999px;
+  width: auto;
+  box-shadow: 2px 2px 0 var(--hard);
+}
+
+.filter-period-btn.active {
+  background: var(--gema);
+  color: var(--on-gema);
+}
+
+/* ---------- Perfil ---------- */
+
+.profile-avatar-container {
+  position: relative;
+  width: 88px;
+  height: 88px;
+  margin: 0 auto 14px auto;
+}
+
+.profile-avatar-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--edge);
+  box-shadow: 4px 4px 0 var(--primary);
+  background: var(--secondary);
+}
+
+.profile-info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 2px dotted var(--card-border);
+  font-size: 0.85rem;
+}
+
+.profile-info-row:last-child {
+  border-bottom: none;
+}
+
+.dev-credits {
+  margin-top: 24px;
+  padding: 14px;
+  background: var(--secondary);
+  border: 2px dashed var(--edge);
+  border-radius: 12px;
+  text-align: center;
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+/* ---------- Dock de navegação (flutuante) ---------- */
+
+.bottom-nav {
+  position: sticky;
+  bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  margin: auto 16px 0;
+  align-self: stretch;
+  flex-shrink: 0;
+  background: var(--dock-bg);
+  border: 2px solid var(--edge);
+  border-radius: 999px;
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+  padding: 5px;
+  z-index: 100;
+  box-shadow: 4px 4px 0 var(--hard);
+}
+
+.nav-item {
+  flex: 1;
+  width: auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 9px 6px;
+  border-radius: 999px;
+  color: var(--dock-fg);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.nav-item.active {
+  background: var(--dock-on);
+  color: var(--dock-on-fg);
+  font-weight: 800;
+}
+
+.nav-icon {
+  font-size: 1.05rem;
+  line-height: 1;
+}
+
+/* ---------- Modais ---------- */
+
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(42, 20, 12, 0.62);
+  z-index: 1000;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.modal.active {
+  display: flex;
+}
+
+.modal-top {
+  align-items: flex-start !important;
+  padding-top: 30px !important;
+  z-index: 2000 !important;
+}
+
+.modal-content {
+  background: var(--card);
+  border: 2px solid var(--edge);
+  border-radius: 8px 22px 22px 8px;
+  padding: 24px;
+  width: 100%;
+  max-width: 380px;
+  text-align: center;
+  box-shadow: 6px 6px 0 var(--hard);
+  max-height: 90vh;
+  max-height: 90dvh;
+  overflow-y: auto;
+}
+
+.modal.active .modal-content {
+  animation: modal-in 0.18s ease-out;
+}
+
+@keyframes modal-in {
+  from { opacity: 0; transform: translateY(12px) scale(0.98); }
+  to   { opacity: 1; transform: none; }
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.spinner {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 3px solid var(--secondary);
+  border-radius: 50%;
+  border-top-color: var(--primary);
+  animation: spin 0.8s linear infinite;
+}
+
+/* ---------- Admin / métricas ---------- */
+
+.admin-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.admin-stat-card {
+  background: var(--card);
+  border: 2px solid var(--edge);
+  padding: 14px;
+  border-radius: 10px 10px 10px 3px;
+  text-align: left;
+  box-shadow: 3px 3px 0 var(--hard);
+}
+
+.admin-stat-val {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin-top: 2px;
+  line-height: 1.1;
+}
+
+.admin-stat-lbl {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+/* ---------- Ajustes nos blocos com estilo inline do HTML ----------
+   Só mexem em cor, contorno e sombra (nunca em display), para
+   o app.js continuar mostrando e escondendo tudo como antes. */
+
+/* painéis principais: contorno de cacau e sombra dura */
+.screen > [style*="border:1px solid var(--card-border)"],
+.admin-tab-content > [style*="border:1px solid var(--card-border)"],
+#dash-sub-overview > [style*="border:1px solid var(--card-border)"],
+#dash-sub-finance > [style*="border:1px solid var(--card-border)"],
+.screen > [style*="border:2px solid var(--primary)"] {
+  border: 2px solid var(--edge) !important;
+  border-radius: 12px 12px 12px 4px !important;
+  box-shadow: 3px 3px 0 var(--hard) !important;
+}
+
+.screen > [style*="border:2px solid var(--primary)"] {
+  box-shadow: 5px 5px 0 var(--primary) !important;
+}
+
+/* oferta da semana: bloco escuro com legenda em gema */
+#client-sponsored-banner {
+  background: var(--spot) !important;
+  color: var(--on-spot) !important;
+  border: 2px solid var(--edge) !important;
+  border-radius: 8px 24px 24px 8px !important;
+  box-shadow: 6px 6px 0 var(--primary) !important;
+}
+
+#client-sponsored-banner::before {
+  display: none;
+}
+
+#client-sponsored-banner span[style*="#e0e7ff"] {
+  color: var(--gema) !important;
+}
+
+#client-sponsored-legend-text {
+  color: var(--on-spot) !important;
+}
+
+#client-sponsored-banner a {
+  background: rgba(255, 255, 255, 0.14) !important;
+  border-color: rgba(255, 255, 255, 0.5) !important;
+  backdrop-filter: none !important;
+}
+
+/* avisos */
+#client-global-banner,
+#merchant-banner-notice {
+  background: var(--accent) !important;
+  color: var(--on-accent) !important;
+  border: 2px solid var(--edge) !important;
+  border-radius: 10px !important;
+  box-shadow: 3px 3px 0 var(--hard) !important;
+}
+
+#vip-expiring-alert {
+  background: var(--gema) !important;
+  color: var(--on-gema) !important;
+  border: 2px solid var(--edge) !important;
+  border-radius: 10px !important;
+  box-shadow: 3px 3px 0 var(--hard) !important;
+}
+
+/* extrato de economia: verde vira gema */
+[style*="#10b981 0%"] {
+  background: var(--gema) !important;
+  color: var(--on-gema) !important;
+  border: 2px solid var(--edge) !important;
+  border-radius: 6px 20px 20px 6px !important;
+  box-shadow: 5px 5px 0 var(--hard) !important;
+}
+
+/* ---------- Desktop: o app aparece como um cartão no centro ---------- */
+
+@media (min-width: 600px) {
+  body {
+    padding: 24px 0;
+  }
+  .app-shell {
+    height: 92vh;
+    max-height: 880px;
+    border-radius: 30px;
+    border: 2px solid var(--edge);
+    box-shadow: 10px 10px 0 var(--hard);
+  }
+  .top-header {
+    border-radius: 28px 28px 0 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
